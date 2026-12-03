@@ -1,0 +1,165 @@
+{
+  "_note": "信源登记表。tier: A=权威一手（公告/备案/预算/判决）、B=通讯社与专业机构、C=市场化媒体。feed 为实测可用的 RSS；没有 feed 的是官方站点，需人工或直连补。",
+  "version": 3,
+  "updated": "2026-11-18",
+  "sources": [
+    {
+      "id": "xinhua", "name": "新华社", "tier": "B", "region": "cn", "kind": "wire",
+      "feed": "http://www.xinhuanet.com/politics/news_politics.xml",
+      "site": "http://www.news.cn/", "note": "国家通讯社，通稿源头；同一事件大量转引自此"
+    },
+    {
+      "id": "people", "name": "人民网", "tier": "B", "region": "cn", "kind": "wire",
+      "feed": "http://www.people.com.cn/rss/politics.xml",
+      "site": "http://www.people.com.cn/", "note": "官方媒体，与新华社高度同源"
+    },
+    {
+      "id": "chinanews", "name": "中国新闻网", "tier": "B", "region": "cn", "kind": "wire",
+      "feed": "https://www.chinanews.com.cn/rss/scroll-news.xml",
+      "site": "https://www.chinanews.com.cn/", "note": "中新社背景，滚动快"
+    },
+    {
+      "id": "huanqiu", "name": "环球时报", "tier": "C", "region": "cn", "kind": "media",
+      "feed": "https://www.globaltimes.cn/rss/outbrain.xml",
+      "site": "https://www.globaltimes.cn/", "note": "市场化官媒，措辞偏强硬"
+    },
+    {
+      "id": "jiemian", "name": "界面新闻", "tier": "C", "region": "cn", "kind": "media",
+      "feed": "https://a.jiemian.com/index.php?m=article&a=rss",
+      "site": "https://www.jiemian.com/", "note": "财经向，商业信息较多"
+    },
+    {
+      "id": "eeo", "name": "经济观察网", "tier": "C", "region": "cn", "kind": "media",
+      "feed": "http://www.eeo.com.cn/rss.xml",
+      "site": "http://www.eeo.com.cn/", "note": "财经调查稿偶有硬材料"
+    },
+    {
+      "id": "cna", "name": "中央社", "tier": "B", "region": "tw", "kind": "wire",
+      "feed": "https://feeds.feedburner.com/rsscna/intworld",
+      "site": "https://www.cna.com.tw/", "note": "台湾通讯社，官方消息转述最快"
+    },
+    {
+      "id": "udn", "name": "联合报", "tier": "C", "region": "tw", "kind": "media",
+      "feed": "https://udn.com/rssfeed/news/2/6638?ch=news",
+      "site": "https://udn.com/", "note": "台湾主流报，立场偏中间"
+    },
+    {
+      "id": "ltn", "name": "自由时报", "tier": "C", "region": "tw", "kind": "media",
+      "feed": "https://news.ltn.com.tw/rss/politics.xml",
+      "site": "https://news.ltn.com.tw/", "note": "台湾主流报，立场鲜明，需与联合报对读"
+    },
+    {
+      "id": "mingpao", "name": "明报", "tier": "C", "region": "hk", "kind": "media",
+      "feed": "https://news.mingpao.com/rss/pns/s00001.xml",
+      "site": "https://news.mingpao.com/", "note": "香港报章，两岸新闻常有一手采访"
+    },
+    {
+      "id": "scmp", "name": "South China Morning Post", "tier": "C", "region": "hk", "kind": "media",
+      "feed": "https://www.scmp.com/rss/91/feed",
+      "site": "https://www.scmp.com/", "note": "英文，中国视角，海外引用多"
+    },
+    {
+      "id": "nikkei", "name": "Nikkei Asia", "tier": "C", "region": "jp", "kind": "media",
+      "feed": "https://asia.nikkei.com/rss/feed/nar",
+      "site": "https://asia.nikkei.com/", "note": "日本财经，供应链与航运信息较细"
+    },
+    {
+      "id": "bbc_zh", "name": "BBC 中文", "tier": "C", "region": "uk", "kind": "media",
+      "feed": "https://feeds.bbci.co.uk/zhongwen/simp/rss.xml",
+      "site": "https://www.bbc.com/zhongwen/simp", "note": "国际视角，核实流程较规范"
+    },
+    {
+      "id": "rfi_zh", "name": "法广中文", "tier": "C", "region": "fr", "kind": "media",
+      "feed": "https://www.rfi.fr/cn/rss",
+      "site": "https://www.rfi.fr/cn/", "note": "法语区视角，涉华报道需交叉"
+    },
+    {
+      "id": "dw_zh", "name": "德国之声中文", "tier": "C", "region": "de", "kind": "media",
+      "feed": "https://rss.dw.com/rdf/rss-chi-all",
+      "site": "https://www.dw.com/zh/", "note": "欧陆视角，常援引智库"
+    },
+    {
+      "id": "nyt_zh", "name": "纽约时报中文网", "tier": "C", "region": "us", "kind": "media",
+      "feed": "https://cn.nytimes.com/rss/",
+      "site": "https://cn.nytimes.com/", "note": "美方视角，深度稿多"
+    },
+
+    {
+      "id": "gov_cn", "name": "中国政府网", "tier": "A", "region": "cn", "kind": "official",
+      "feed": null, "site": "https://www.gov.cn/", "note": "政策原文与国务院文件，最高硬度"
+    },
+    {
+      "id": "mod_cn", "name": "国防部", "tier": "A", "region": "cn", "kind": "official",
+      "feed": null, "site": "http://www.mod.gov.cn/", "note": "发言人答问与军事行动表述"
+    },
+    {
+      "id": "gwytb", "name": "国台办", "tier": "A", "region": "cn", "kind": "official",
+      "feed": null, "site": "http://www.gwytb.gov.cn/", "note": "涉台官方表态的唯一原文出口"
+    },
+    {
+      "id": "mofcom", "name": "商务部", "tier": "A", "region": "cn", "kind": "official",
+      "feed": null, "site": "http://www.mofcom.gov.cn/", "note": "贸易措施、出口管制清单"
+    },
+    {
+      "id": "customs", "name": "海关总署", "tier": "A", "region": "cn", "kind": "official",
+      "feed": null, "site": "http://www.customs.gov.cn/", "note": "进出口统计月报，可核对贸易口径"
+    },
+    {
+      "id": "stats_cn", "name": "国家统计局", "tier": "A", "region": "cn", "kind": "official",
+      "feed": null, "site": "https://www.stats.gov.cn/", "note": "宏观数据原始出处"
+    },
+    {
+      "id": "msa_cn", "name": "中国海事局", "tier": "A", "region": "cn", "kind": "official",
+      "feed": null, "site": "https://www.msa.gov.cn/", "note": "航行警告与禁航区，带编号与坐标"
+    },
+    {
+      "id": "mnd_tw", "name": "台湾国防部", "tier": "A", "region": "tw", "kind": "official",
+      "feed": null, "site": "https://www.mnd.gov.tw/", "note": "每日军事动态，可做时间序列"
+    },
+    {
+      "id": "mac_tw", "name": "台湾陆委会", "tier": "A", "region": "tw", "kind": "official",
+      "feed": null, "site": "https://www.mac.gov.tw/", "note": "官方表态与统计"
+    },
+    {
+      "id": "fsc_tw", "name": "台湾金管会", "tier": "A", "region": "tw", "kind": "official",
+      "feed": null, "site": "https://www.fsc.gov.tw/", "note": "资本流动与金融监管数据"
+    },
+    {
+      "id": "dsca", "name": "美国国防安全合作局", "tier": "A", "region": "us", "kind": "official",
+      "feed": null, "site": "https://www.dsca.mil/", "note": "对台军售通告，每笔带编号与金额"
+    },
+    {
+      "id": "state_us", "name": "美国国务院", "tier": "A", "region": "us", "kind": "official",
+      "feed": null, "site": "https://www.state.gov/", "note": "新闻稿与简报原文"
+    },
+    {
+      "id": "fedreg", "name": "Federal Register", "tier": "A", "region": "us", "kind": "official",
+      "feed": "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Btype%5D=RULE",
+      "site": "https://www.federalregister.gov/", "note": "规则与制裁的法定原文，可检索"
+    },
+    {
+      "id": "sse", "name": "上海航运交易所", "tier": "A", "region": "cn", "kind": "official",
+      "feed": null, "site": "https://www.sse.net.cn/", "note": "运价指数，属于市场数据而非叙事"
+    },
+    {
+      "id": "rand", "name": "RAND", "tier": "B", "region": "us", "kind": "thinktank",
+      "feed": null, "site": "https://www.rand.org/", "note": "公开报告质量高，结论常被引用"
+    },
+    {
+      "id": "csis", "name": "CSIS", "tier": "B", "region": "us", "kind": "thinktank",
+      "feed": null, "site": "https://www.csis.org/", "note": "ChinaPower 系列有可核对数据"
+    },
+    {
+      "id": "sipri", "name": "SIPRI", "tier": "B", "region": "se", "kind": "thinktank",
+      "feed": null, "site": "https://www.sipri.org/", "note": "军费与军贸数据库，口径统一"
+    },
+    {
+      "id": "iiss", "name": "IISS", "tier": "B", "region": "uk", "kind": "thinktank",
+      "feed": null, "site": "https://www.iiss.org/", "note": "军事平衡年鉴"
+    },
+    {
+      "id": "indsr", "name": "台湾国防安全研究院", "tier": "B", "region": "tw", "kind": "thinktank",
+      "feed": null, "site": "https://indsr.org.tw/", "note": "台湾官方智库，立场需标注"
+    }
+  ]
+}

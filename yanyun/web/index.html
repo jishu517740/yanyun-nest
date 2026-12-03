@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>燕云推案 · 燕巢</title>
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<div class="glow"></div>
+
+<header class="topbar">
+  <div class="brand">
+    <svg viewBox="0 0 48 48" class="mark" aria-hidden="true">
+      <path d="M24 5c8 6 12 13 12 21a12 12 0 0 1-24 0C12 18 16 11 24 5z" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <path d="M24 12v22M17 20c3 2 4 5 4 9M31 20c-3 2-4 5-4 9" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+    </svg>
+    <div class="brand-text">
+      <h1>燕云推案</h1>
+      <p>大胆假设 · 小心求证</p>
+    </div>
+  </div>
+  <div class="topmeta">
+    <span id="srcCount" class="pill">信源载入中…</span>
+  </div>
+</header>
+
+<main>
+  <section class="modes" id="modes">
+    <button class="mode-card is-active" data-mode="a">
+      <span class="mode-idx">A</span>
+      <div>
+        <h2>多文归约</h2>
+        <p>几篇文章 → 比对数值 / 时间 / 否认 / 转载 → 一个结论</p>
+        <span class="hint">已有多个立场的报道时用</span>
+      </div>
+    </button>
+    <button class="mode-card" data-mode="b">
+      <span class="mode-idx">B</span>
+      <div>
+        <h2>单文起推</h2>
+        <p>一篇 → 起一条可证伪结论 → 主动检索求证</p>
+        <span class="hint">只有单一信源时用</span>
+      </div>
+    </button>
+  </section>
+
+  <section class="panel">
+    <div class="panel-head">
+      <h3>材料</h3>
+      <span class="muted">每行一个链接，或服务器上的文件路径</span>
+    </div>
+    <textarea id="inputs" spellcheck="false" placeholder="https://example.com/a.html&#10;https://example.com/b.html&#10;/path/to/local.json">samples/台海-合成样例.json</textarea>
+
+    <div class="controls">
+      <label class="field">
+        <span>题材包</span>
+        <select id="topic"><option value="">无（只做横向）</option></select>
+      </label>
+      <label class="field">
+        <span>假设上限</span>
+        <input id="maxh" type="number" min="1" max="12" value="6">
+      </label>
+      <button id="run" class="primary">开始推演</button>
+    </div>
+
+    <div class="thresholds" id="thresholds">
+      <div class="th-head">论据门槛 <span class="muted">（仅模式 B 生效）</span></div>
+      <div class="th-grid">
+        <label class="field"><span>独立信源组 ≥</span><input id="minGroups" type="number" min="1" max="6" value="2"></label>
+        <label class="field"><span>A 级来源 ≥</span><input id="minAuth" type="number" min="0" max="5" value="1"></label>
+        <label class="field"><span>检索轮次 ≤</span><input id="maxRounds" type="number" min="1" max="6" value="3"></label>
+        <label class="field"><span>单轮抓取 ≤</span><input id="maxSources" type="number" min="1" max="40" value="12"></label>
+      </div>
+      <label class="check"><input id="reqRefute" type="checkbox" checked> 强制生成推翻查询</label>
+      <label class="check"><input id="useSources" type="checkbox" checked> 启用内置信源（16 个可用订阅）</label>
+    </div>
+  </section>
+
+  <section id="progressPanel" class="panel log hidden">
+    <div class="panel-head"><h3>运行日志</h3><span id="statusBadge" class="badge">运行中</span></div>
+    <ol id="progress" class="log-list"></ol>
+  </section>
+
+  <section id="results"></section>
+</main>
+
+<script src="/assets/app.js"></script>
+</body>
+</html>
